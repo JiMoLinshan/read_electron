@@ -1,6 +1,13 @@
 const { app, BrowserWindow, ipcMain } = require('electron/main')
 const path = require('node:path')
 
+if (require('electron-squirrel-startup')) app.quit()
+
+if (app.isPackaged) {
+  require('update-electron-app')({ repo: 'JiMoLinshan/read_electron' })
+}
+
+
 const createWindow = () => {
   const win = new BrowserWindow({
     width: 800,
@@ -10,12 +17,12 @@ const createWindow = () => {
     }
   })
 
-  win.webContents.openDevTools()
+  // win.webContents.openDevTools()
+  if (!app.isPackaged) win.webContents.openDevTools()
   win.loadFile('index.html')
 }
 
 app.whenReady().then(() => {
-  ipcMain.handle('ping', () => 'pong')
   createWindow()
 
   app.on('activate', () => {
