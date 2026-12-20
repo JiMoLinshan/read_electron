@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UI 05 · 导入书籍弹窗</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="dialog-page">
+      <img class="dialog-bg" src="../exports/01-bookshelf.png" alt="" />
+      <div class="dialog-backdrop">
+        <section class="import-dialog" role="dialog" aria-modal="true" aria-labelledby="import-title">
+          <header class="dialog-head">
+            <span class="dialog-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 15V4M8 8l4-4 4 4" />
+                <path d="M5 14v4.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V14" />
+              </svg>
+            </span>
+            <div class="dialog-title">
+              <h2 id="import-title">导入书籍</h2>
+              <p>把本地小说加入书架，原文件会完整复制到应用数据目录。</p>
+            </div>
+            <button class="dialog-close" type="button" aria-label="关闭">
+              <svg viewBox="0 0 16 16"><path d="m4 4 8 8M12 4l-8 8" /></svg>
+            </button>
+          </header>
+
+          <div class="dropzone">
+            <span class="dropzone-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 15V5M8.5 8.5 12 5l3.5 3.5" />
+                <path d="M5 15.5v2A1.5 1.5 0 0 0 6.5 19h11a1.5 1.5 0 0 0 1.5-1.5v-2" />
+              </svg>
+            </span>
+            <strong>拖拽 TXT 文件到这里，或点击选择</strong>
+            <span>支持 UTF-8 / GBK / GB18030 自动识别 · 单本建议不超过 50 MB</span>
+          </div>
+
+          <div class="file-card">
+            <span class="file-icon" aria-hidden="true">TXT</span>
+            <div class="file-info">
+              <div class="file-name">雾岭来信.txt</div>
+              <div class="file-meta">4.2 MB · 计算机文本文件 · 刚刚添加</div>
+            </div>
+            <span class="file-status">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.2 2.7 2.7 6.3-6" /></svg>
+              已识别
+            </span>
+            <button class="file-remove" type="button" aria-label="移除文件">
+              <svg viewBox="0 0 16 16"><path d="m4 4 8 8M12 4l-8 8" /></svg>
+            </button>
+          </div>
+
+          <div class="dialog-fields">
+            <div class="field-box">
+              <span class="field-label">文本编码</span>
+              <div class="field-value">
+                <span>自动识别（GBK）</span>
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" /></svg>
+              </div>
+            </div>
+            <div class="field-box">
+              <span class="field-label">导入后的书架显示</span>
+              <div class="field-value">
+                <span>雾岭来信</span>
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10.5 2.5h3v3M13.2 2.8l-5 5M6 3.5H4a1.5 1.5 0 0 0-1.5 1.5v7A1.5 1.5 0 0 0 4 13.5h7a1.5 1.5 0 0 0 1.5-1.5v-2" /></svg>
+              </div>
+            </div>
+          </div>
+
+          <footer class="dialog-foot">
+            <p class="dialog-note">导入后会自动按章节切分并生成目录，所有内容只保存在这台电脑上。</p>
+            <div class="dialog-actions">
+              <button class="btn-cancel" type="button">取消</button>
+              <button class="btn-import" type="button">
+                导入到书架
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg>
+              </button>
+            </div>
+          </footer>
+        </section>
+      </div>
+    </div>
+  </body>
+</html>

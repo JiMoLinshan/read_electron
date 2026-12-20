@@ -1,0 +1,85 @@
+:root {
+  color-scheme: light;
+  font-family:
+    'Segoe UI',
+    'PingFang SC',
+    'Microsoft YaHei',
+    'Noto Sans CJK SC',
+    'Source Han Sans SC',
+    sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --font-serif:
+    'Noto Serif SC',
+    'Source Han Serif SC',
+    'Songti SC',
+    'STSong',
+    SimSun,
+    'Noto Serif CJK SC',
+    serif;
+  --color-bg: #f2ede3;
+  --color-surface: #fbf8f1;
+  --color-surface-strong: #fffdf8;
+  --color-ink: #2b251f;
+  --color-ink-soft: #574e43;
+  --color-muted: #83786a;
+  --color-line: #ddd3c4;
+  --color-line-strong: #c8bba8;
+  --color-accent: #965138;
+  --color-accent-dark: #7d3f2a;
+  --color-accent-soft: #f0e0d3;
+  --shadow-soft: 0 18px 45px rgba(74, 55, 36, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+  color: var(--color-ink);
+  background:
+    radial-gradient(circle at 8% 0%, rgba(255, 255, 255, 0.8), transparent 36%),
+    radial-gradient(circle at 95% 5%, rgba(214, 188, 154, 0.28), transparent 30%),
+    var(--color-bg);
+}
+
+button {
+  padding: 0;
+  border: 0;
+  font: inherit;
+  color: inherit;
+  background: none;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+::selection {
+  color: #291911;
+  background: #ddc0ac;
+}

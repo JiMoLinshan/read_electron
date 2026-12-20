@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UI 01 · 书架</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="screen shelf-screen">
+      <header class="app-header">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 6.5C10.2 5.2 7.8 4.6 5 4.7v13c2.8-.1 5.2.5 7 1.8 1.8-1.3 4.2-1.9 7-1.8v-13c-2.8-.1-5.2.5-7 1.8Z" />
+              <path d="M12 6.5v13" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">页间</span>
+            <span class="brand-sub">本地小说阅读器</span>
+          </span>
+        </div>
+        <nav class="nav-pills" aria-label="主导航">
+          <button class="nav-pill active" type="button">书架</button>
+          <button class="nav-pill" type="button">阅读</button>
+        </nav>
+      </header>
+
+      <main class="shelf-main">
+        <div class="shelf-heading-row">
+          <div class="shelf-heading">
+            <p class="eyebrow">LIBRARY · 12 本藏书</p>
+            <h1>我的书架</h1>
+            <p>把想读的故事，放在一个安静的地方。</p>
+          </div>
+          <div class="heading-actions">
+            <button class="sort-button" type="button">
+              最近阅读
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" /></svg>
+            </button>
+            <button class="btn btn-primary" type="button">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" /></svg>
+              导入书籍
+            </button>
+          </div>
+        </div>
+
+        <section class="continue-card" aria-label="继续阅读">
+          <div class="continue-cover">
+            <div class="cover cover-mist">
+              <span class="cover-series">YEJIAN · 01</span>
+              <span class="cover-title vertical">雾岭来信</span>
+              <span class="cover-author">沈观澜 著</span>
+              <span class="moon"></span>
+              <i class="ridge back"></i>
+              <i class="ridge"></i>
+            </div>
+          </div>
+
+          <div class="continue-info">
+            <div class="continue-eyebrow"><span class="dot"></span>继续阅读 · 上次读到 昨天 22:14</div>
+            <h2>雾岭来信</h2>
+            <div class="continue-author">沈观澜 著 · 长篇小说</div>
+            <div class="continue-chapter">第二卷 · 第十二章 雪夜来信</div>
+            <div class="continue-progress-row">
+              <div class="progress-track"><span class="progress-fill" style="width: 62%"></span></div>
+              <span class="continue-progress-label">已读<strong>62%</strong> · 剩余约 1 小时 40 分</span>
+            </div>
+            <div class="continue-actions">
+              <button class="btn btn-primary btn-continue" type="button">
+                继续阅读
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg>
+              </button>
+              <button class="btn-text" type="button">查看目录</button>
+            </div>
+          </div>
+
+          <div class="continue-quote">
+            <blockquote>雪落下来的时候，整座山都安静了，只有远处的灯还亮着。</blockquote>
+            <cite>——《雾岭来信》</cite>
+            <div class="continue-stats">
+              <div class="continue-stat">
+                <strong>4h 20m</strong>
+                <span>本周阅读</span>
+              </div>
+              <div class="continue-stat">
+                <strong>6 天</strong>
+                <span>连续阅读</span>
+              </div>
+              <div class="continue-stat">
+                <strong>18.5h</strong>
+                <span>累计阅读</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div class="shelf-bar">
+          <div class="shelf-bar-left">
+            <h2>全部书籍</h2>
+            <span class="count-badge">12 本</span>
+          </div>
+          <div class="filter-tabs" aria-label="书籍筛选">
+            <button class="filter-tab active" type="button">全部</button>
+            <button class="filter-tab" type="button">在读</button>
+            <button class="filter-tab" type="button">已读完</button>
+          </div>
+        </div>
+
+        <section class="book-grid" aria-label="书籍列表">
+          <article class="book-card">
+            <div class="book-cover-wrap">
+              <div class="cover cover-mist">
+                <span class="cover-series">YEJIAN · 01</span>
+                <span class="cover-title vertical">雾岭来信</span>
+                <span class="cover-author">沈观澜 著</span>
+                <span class="moon"></span>
+                <i class="ridge back"></i>
+                <i class="ridge"></i>
+              </div>
+            </div>
+            <div class="book-info">
+              <div class="book-title-row">
+                <span class="book-title">雾岭来信</span>
+                <span class="book-badge badge-reading">在读</span>
+              </div>
+              <div class="book-author">沈观澜</div>
+              <div class="book-progress">
+                <div class="progress-track"><span class="progress-fill" style="width: 62%"></span></div>
+                <span class="book-progress-label">62%</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-cover-wrap">
+              <div class="cover cover-hills">
+                <span class="cover-series">YEJIAN · 02</span>
+                <span class="cover-title vertical">山海旧闻</span>
+                <span class="cover-author">顾青禾 著</span>
+                <span class="frame"></span>
+                <span class="sun"></span>
+                <span class="stamp">旧闻</span>
+              </div>
+            </div>
+            <div class="book-info">
+              <div class="book-title-row">
+                <span class="book-title">山海旧闻</span>
+                <span class="book-badge badge-reading">在读</span>
+              </div>
+              <div class="book-author">顾青禾</div>
+              <div class="book-progress">
+                <div class="progress-track"><span class="progress-fill" style="width: 28%"></span></div>
+                <span class="book-progress-label">28%</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card is-done">
+            <div class="book-cover-wrap">
+              <div class="cover cover-night">
+                <span class="cover-series">YEJIAN · 03</span>
+                <span class="cover-title vertical">长夜行舟</span>
+                <span class="cover-author">林见鹿 著</span>
+                <span class="moon"></span>
+                <span class="sail"></span>
+                <span class="hull"></span>
+                <div class="waves"></div>
+              </div>
+            </div>
+            <div class="book-info">
+              <div class="book-title-row">
+                <span class="book-title">长夜行舟</span>
+                <span class="book-badge badge-done">已读完</span>
+              </div>
+              <div class="book-author">林见鹿</div>
+              <div class="book-progress">
+                <div class="progress-track"><span class="progress-fill" style="width: 100%"></span></div>
+                <span class="book-progress-label">100%</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-cover-wrap">
+              <div class="cover cover-stars">
+                <span class="cover-series">YEJIAN · 04</span>
+                <span class="cover-title">星子落进<br />茶杯</span>
+                <span class="cover-author">苏慢 著</span>
+                <span class="star s1"></span>
+                <span class="star s2"></span>
+                <span class="star s3"></span>
+                <span class="star s4"></span>
+                <span class="cup"></span>
+              </div>
+            </div>
+            <div class="book-info">
+              <div class="book-title-row">
+                <span class="book-title">星子落进茶杯</span>
+                <span class="book-badge badge-reading">在读</span>
+              </div>
+              <div class="book-author">苏慢</div>
+              <div class="book-progress">
+                <div class="progress-track"><span class="progress-fill" style="width: 12%"></span></div>
+                <span class="book-progress-label">12%</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card is-new">
+            <div class="book-cover-wrap">
+              <div class="cover cover-letter">
+                <span class="cover-series">YEJIAN · 05</span>
+                <span class="cover-title vertical">南方慢信</span>
+                <span class="cover-author">周遥 著</span>
+                <span class="letter-lines"></span>
+                <span class="seal">信</span>
+              </div>
+            </div>
+            <div class="book-info">
+              <div class="book-title-row">
+                <span class="book-title">南方慢信</span>
+                <span class="book-badge badge-new">新书</span>
+              </div>
+              <div class="book-author">周遥</div>
+              <div class="book-progress">
+                <div class="progress-track"><span class="progress-fill"></span></div>
+                <span class="book-progress-label">0%</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card is-done">
+            <div class="book-cover-wrap">
+              <div class="cover cover-field">
+                <span class="cover-series">YEJIAN · 06</span>
+                <span class="cover-title vertical">纸上荒野</span>
+                <span class="cover-author">陈默 著</span>
+                <span class="horizon"></span>
+                <div class="grass"></div>
+              </div>
+            </div>
+            <div class="book-info">
+              <div class="book-title-row">
+                <span class="book-title">纸上荒野</span>
+                <span class="book-badge badge-done">已读完</span>
+              </div>
+              <div class="book-author">陈默</div>
+              <div class="book-progress">
+                <div class="progress-track"><span class="progress-fill" style="width: 100%"></span></div>
+                <span class="book-progress-label">100%</span>
+              </div>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

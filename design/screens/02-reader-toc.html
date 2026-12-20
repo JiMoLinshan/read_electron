@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UI 02 · 阅读页 · 目录</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="screen reader-screen">
+      <header class="reader-topbar">
+        <div class="topbar-left">
+          <div class="brand is-compact">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 6.5C10.2 5.2 7.8 4.6 5 4.7v13c2.8-.1 5.2.5 7 1.8 1.8-1.3 4.2-1.9 7-1.8v-13c-2.8-.1-5.2.5-7 1.8Z" />
+                <path d="M12 6.5v13" />
+              </svg>
+            </span>
+            <span class="brand-name">页间</span>
+          </div>
+          <span class="topbar-divider"></span>
+          <button class="back-link" type="button">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10H4M9 5l-5 5 5 5" /></svg>
+            书架
+          </button>
+        </div>
+
+        <div class="topbar-center">
+          <span class="topbar-book">雾岭来信</span>
+          <span class="topbar-dot">·</span>
+          <span class="topbar-chapter">第十二章 雪夜来信</span>
+        </div>
+
+        <div class="topbar-right">
+          <button class="tool-btn active" type="button">
+            <svg viewBox="0 0 18 18" aria-hidden="true">
+              <path d="M3.5 5h11M3.5 9h11M3.5 13h7" />
+            </svg>
+            目录
+          </button>
+          <button class="tool-btn" type="button">
+            <svg viewBox="0 0 18 18" aria-hidden="true">
+              <path d="M4 5.5h10M4 9h10M4 12.5h10" />
+              <circle cx="7" cy="5.5" r="1.7" fill="currentColor" stroke="none" />
+              <circle cx="11.5" cy="9" r="1.7" fill="currentColor" stroke="none" />
+              <circle cx="6.5" cy="12.5" r="1.7" fill="currentColor" stroke="none" />
+            </svg>
+            设置
+          </button>
+        </div>
+      </header>
+
+      <div class="reader-body">
+        <aside class="toc-panel">
+          <div class="toc-head">
+            <div>
+              <p class="toc-kicker">CONTENTS</p>
+              <h2>目录</h2>
+            </div>
+            <span class="toc-count">共 24 章</span>
+          </div>
+
+          <div class="toc-list">
+            <div class="toc-volume">第一卷 · 山中来客</div>
+            <button class="toc-item" type="button">
+              <span class="toc-title">第一章 雾起</span>
+              <span class="toc-state"><svg viewBox="0 0 16 16"><path d="m3.5 8.2 2.7 2.7 6.3-6" /></svg></span>
+            </button>
+            <button class="toc-item" type="button">
+              <span class="toc-title">第二章 旧驿站的灯</span>
+              <span class="toc-state"><svg viewBox="0 0 16 16"><path d="m3.5 8.2 2.7 2.7 6.3-6" /></svg></span>
+            </button>
+            <button class="toc-item" type="button">
+              <span class="toc-title">第三章 山外来信</span>
+              <span class="toc-state"><svg viewBox="0 0 16 16"><path d="m3.5 8.2 2.7 2.7 6.3-6" /></svg></span>
+            </button>
+            <button class="toc-item" type="button">
+              <span class="toc-title">第四章 错认的归人</span>
+              <span class="toc-state"><svg viewBox="0 0 16 16"><path d="m3.5 8.2 2.7 2.7 6.3-6" /></svg></span>
+            </button>
+            <button class="toc-item" type="button">
+              <span class="toc-title">第五章 雨后的石阶</span>
+              <span class="toc-state"><svg viewBox="0 0 16 16"><path d="m3.5 8.2 2.7 2.7 6.3-6" /></svg></span>
+            </button>
+
+            <div class="toc-volume">第二卷 · 雪落时节</div>
+            <button class="toc-item" type="button">
+              <span class="toc-title">第六章 第一场雪</span>
+              <span class="toc-state"><svg viewBox="0 0 16 16"><path d="m3.5 8.2 2.7 2.7 6.3-6" /></svg></span>
+            </button>
+            <button class="toc-item" type="button">
+              <span class="toc-title">第七章 炉火与旧事</span>
+              <span class="toc-state"><svg viewBox="0 0 16 16"><path d="m3.5 8.2 2.7 2.7 6.3-6" /></svg></span>
+            </button>
+            <button class="toc-item" type="button">
+              <span class="toc-title">第八章 山路尽头</span>
+              <span class="toc-state"><svg viewBox="0 0 16 16"><path d="m3.5 8.2 2.7 2.7 6.3-6" /></svg></span>
+            </button>
+            <button class="toc-item" type="button">
+              <span class="toc-title">第九章 无人寄出的信</span>
+              <span class="toc-state"><svg viewBox="0 0 16 16"><path d="m3.5 8.2 2.7 2.7 6.3-6" /></svg></span>
+            </button>
+            <button class="toc-item" type="button">
+              <span class="toc-title">第十章 风声渐紧</span>
+              <span class="toc-state"><svg viewBox="0 0 16 16"><path d="m3.5 8.2 2.7 2.7 6.3-6" /></svg></span>
+            </button>
+            <button class="toc-item" type="button">
+              <span class="toc-title">第十一章 灯下故人</span>
+              <span class="toc-state"><svg viewBox="0 0 16 16"><path d="m3.5 8.2 2.7 2.7 6.3-6" /></svg></span>
+            </button>
+            <button class="toc-item current" type="button">
+              <span class="toc-title">第十二章 雪夜来信</span>
+              <span class="toc-state">正在读</span>
+            </button>
+            <button class="toc-item" type="button">
+              <span class="toc-title">第十三章 山外的车马</span>
+            </button>
+            <button class="toc-item" type="button">
+              <span class="toc-title">第十四章 长夜将明</span>
+            </button>
+            <button class="toc-item" type="button">
+              <span class="toc-title">第十五章 山门初开</span>
+            </button>
+          </div>
+
+          <div class="toc-footer">
+            <div class="toc-progress-row">
+              <span>全书进度</span>
+              <strong>62%</strong>
+            </div>
+            <div class="progress-track"><span class="progress-fill" style="width: 62%"></span></div>
+          </div>
+        </aside>
+
+        <main class="reading-stage">
+          <article class="reader-paper theme-paper">
+            <header class="chapter-head">
+              <p class="chapter-kicker">第二卷 · 雪落时节</p>
+              <h1>第十二章 雪夜来信</h1>
+              <div class="chapter-ornament"><span></span><i></i><span></span></div>
+            </header>
+
+            <div class="chapter-prose">
+              <p>雪是傍晚开始下的。起初只是零星几粒，落在窗纸上，像有人用指尖轻轻叩门。到了掌灯时分，山道上已经铺了薄薄一层白，连远处驿站的灯都显得比平日更远了些。</p>
+              <p>沈知遥把炉火拨旺，又从架上取下那封未拆的信。信封是旧式的牛皮纸，边角被摩挲得发软，正面只有一行清瘦的小字：雾岭，第十二个雪夜启。</p>
+              <p>她认得那笔迹。三年前的秋天，那个人也是这样写下一封短信，说要去山外寻一味药，等第一场雪落下便回来。后来雪落了又化，化了又落，院子里的梅树开了两回，信却始终没有寄到。</p>
+              <p>信纸只有薄薄一页，上面没有解释，也没有道歉，只写着：“若你读到这封信，请替我看看后山的梅树。它若开了，我便没有失约。”</p>
+              <p>沈知遥推开窗。冷风裹着雪扑进来，院角那株老梅在夜色里沉默着，枝头却已经攒了几点极淡的红。她忽然明白，有些路一个人走得很慢，并不代表他忘了归期。</p>
+            </div>
+
+            <footer class="chapter-footer">
+              <div class="chapter-nav">
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10.5 3.5 6 8l4.5 4.5" /></svg>
+                <span>上一章</span>
+                <strong>第十一章 灯下故人</strong>
+              </div>
+              <div class="chapter-nav next">
+                <span>下一章</span>
+                <strong>第十三章 山外的车马</strong>
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m5.5 3.5 4.5 4.5-4.5 4.5" /></svg>
+              </div>
+            </footer>
+          </article>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>
